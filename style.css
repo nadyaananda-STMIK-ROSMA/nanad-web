@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #fff8fa;
+    color: #333;
+    line-height: 1.8;
+    font-size: 18px; 
+}
+
+/* HEADER */
+header {
+    background: #ffdce6;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #b30059;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #b30059;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 80px;
+    background: #ffe9f0;
+    align-items: center;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #b30059;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #111;
+    color: #fff;
+    padding: 12px 25px;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #333;
+}
+
+aside img {
+    width: 300px;
+    border-radius: 12px;
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    padding: 60px 80px;
+    background: #ffe1eb;
+    gap: 60px;
+    align-items: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #b30059;
+}
+
+.about p {
+    font-size: 20px;
+}
+
+/* MENU SECTION */
+.menu-section {
+    padding: 70px 50px;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 34px;
+    color: #b30059;
+}
+
+.menu-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.menu-box {
+    background: #fff;
+    width: 300px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.menu-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu-box h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.menu-box p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* FOOTER */
+footer {
+    background: #ffdce6;
+    padding: 40px;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 60px;
+    color: #444;
+}
